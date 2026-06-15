@@ -1,4 +1,4 @@
-.login{
+.form{
     box-sizing: border-box;
     display: grid;
     place-items: center;
@@ -6,9 +6,8 @@
     margin: 0%;
     gap: 1rem;
     border: 2px dashed purple;
-}
 
-form{
+    form{
     border: 1px solid;
     padding: 1rem;
 
@@ -18,4 +17,15 @@ form{
     div{
         padding-bottom: 1rem;
     }
+
+    &> :last-child {
+        display: flex;
+        justify-content: flex-end;
+        gap: .25rem;
+
+    }
 }
+  
+
+}
+
